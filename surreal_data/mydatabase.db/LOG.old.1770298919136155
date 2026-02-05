@@ -1,0 +1,1 @@
+2026/02/05-13:41:57.887058 131315200387712 [WARN] [db/db_impl/db_impl_open.cc:1924] Failed to truncate log #13: IO error: While open a file for appending: /mydata/mydatabase.db/000013.log: Permission denied

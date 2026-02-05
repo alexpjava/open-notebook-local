@@ -1,0 +1,1 @@
+2026/02/05-13:44:07.176310 130689471986304 [WARN] [db/db_impl/db_impl_open.cc:2687] DB::Open() failed: IO error: While lock file: /mydata/mydatabase.db/LOCK: Resource temporarily unavailable
